@@ -1,3 +1,5 @@
+package projects.enigma;
+
 public class EnigmaSolver {
     public static void main(String[] args) {
         String cipherText = "HENYRBMDOGILPABNP";

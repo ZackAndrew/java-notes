@@ -1,4 +1,0 @@
-// @Suite
-public class TestRunner {
-}
-

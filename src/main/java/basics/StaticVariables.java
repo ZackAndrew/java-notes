@@ -1,3 +1,5 @@
+package basics;
+
 import java.util.Optional;
 
 public class StaticVariables {

@@ -1,3 +1,5 @@
+package basics;
+
 public enum EnumExample {
     LIKE(1),
     DISLIKE(2),

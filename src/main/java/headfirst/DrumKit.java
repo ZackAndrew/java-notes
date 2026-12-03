@@ -1,3 +1,5 @@
+package headfirst;
+
 class DrumKit {
     boolean topHat = true;
     boolean snare = true;

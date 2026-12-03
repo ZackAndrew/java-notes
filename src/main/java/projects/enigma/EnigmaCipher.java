@@ -1,3 +1,5 @@
+package projects.enigma;
+
 public class EnigmaCipher {
 
     // Внутрішній клас для моделювання ротора

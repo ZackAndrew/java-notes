@@ -1,4 +1,4 @@
-package Inheritance;
+package oop.inheritance;
 
 public class Vehicle {
     int currentSpeed;
