@@ -8,8 +8,8 @@
 |---|---|
 | [`basics`](src/main/java/basics) | Статичні поля, масиви, текстові блоки, enum |
 | [`oop.inheritance`](src/main/java/oop/inheritance) | Наслідування та перевизначення методів |
-| [`collections`](src/main/java/collections) | Масиви й `List`, дженерики |
-| [`algorithms`](src/main/java/algorithms) | Алгоритмічні задачі (Group Anagrams) |
+| [`collections`](src/main/java/collections) | Масиви, `List`, `Set`, `Map`, дженерики |
+| [`algorithms`](src/main/java/algorithms) | Алгоритмічні задачі (Group Anagrams, Two Sum, Contains Duplicate) |
 | [`headfirst`](src/main/java/headfirst) | Вправи з книги Head First Java |
 | [`projects.enigma`](src/main/java/projects/enigma) | Симулятор «Енігми» та перебір позицій роторів |
 | [`projects.timer`](src/main/java/projects/timer) | Графічний таймер на Swing |
