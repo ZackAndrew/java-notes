@@ -9,21 +9,23 @@ class ValidAnagram {
     // Sorting both strings would be O(n log n), but HashMap works for any characters,
     // not only for 'a'-'z' as int[26] does
     public boolean isAnagram(String s, String t) {
-        // strings with different lengths can't be anagrams
         if (s.length() != t.length()) return false;
+        Map<Character, Integer> map = new HashMap<>();
 
-        Map<Character, Integer> map = new HashMap<>(); // character -> how many times it is in s
+        char[] sChar = s.toCharArray();
+        char[] tChar = t.toCharArray();
 
-        for (char c : s.toCharArray()) {
+        for (char c : sChar) {
             map.put(c, map.getOrDefault(c, 0) + 1);
         }
 
-        for (char c : t.toCharArray()) {
-            // t has a character that s doesn't have, or has it more times
-            if (!map.containsKey(c) || map.get(c) == 0) return false;
-            map.put(c, map.get(c) - 1);
+        for (char c : tChar) {
+            if (map.containsKey(c) && map.get(c) > 0) {
+                map.put(c, map.get(c) - 1);
+            } else {
+                return false;
+            }
         }
-        // lengths are equal and no counter went below zero, so all counters are zero
         return true;
     }
 
